@@ -147,8 +147,8 @@ alias b1='brightness 100'
 alias esdiff='sudo vimdiff /opt/retropie/configs/all/emulationstation/es_systems.cfg /etc/emulationstation/es_systems.cfg'
 alias ed='ed -v -p:'
 alias grp='grep -Iir'
-
-#. "$HOME/.cargo/env"
 alias zeptoforth='picocom -b 115200 /dev/ttyACM0'
 alias picomite='picocom -b 115200 --omap delbs /dev/ttyACM0'
 alias quintus='picocom -b 115200 --imap lfcrlf,crcrlf --omap delbs,crlf /dev/ttyACM0'
+
+#. "$HOME/.cargo/env"
